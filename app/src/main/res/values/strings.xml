@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">FreshMarket</string>
+
+    <!-- Menú inferior -->
+    <string name="menu_catalogo">Catálogo</string>
+    <string name="menu_carrito">Carrito</string>
+    <string name="menu_pedidos">Pedidos</string>
+
+    <!-- Sección pendiente de integrar -->
+    <string name="seccion_pendiente_mensaje">Esta sección se desarrolla en la rama de Isaac y se añadirá al integrar las ramas.</string>
+
+    <!-- Historial de pedidos -->
+    <string name="pedidos_titulo">Mis pedidos</string>
+    <string name="pedidos_subtitulo">Pedidos tramitados en FreshMarket</string>
+    <string name="pedido_numero">Pedido #%1$d</string>
+    <string name="pedidos_vacio_titulo">Todavía no hay pedidos</string>
+    <string name="pedidos_vacio_mensaje">Cuando confirmes un pedido desde el carrito aparecerá aquí.</string>
+    <string name="pedidos_error_titulo">No se pudo cargar el historial</string>
+    <string name="reintentar">Reintentar</string>
+    <string name="cargando">Cargando…</string>
+    <plurals name="num_articulos">
+        <item quantity="one">%1$d artículo</item>
+        <item quantity="other">%1$d artículos</item>
+    </plurals>
+    <plurals name="num_pedidos">
+        <item quantity="one">%1$d pedido</item>
+        <item quantity="other">%1$d pedidos</item>
+    </plurals>
+
+    <!-- Detalle del pedido (BottomSheet) -->
+    <string name="detalle_cliente">Cliente</string>
+    <string name="detalle_direccion">Dirección de entrega</string>
+    <string name="detalle_productos">Productos</string>
+    <string name="linea_cantidad_precio">%1$d × %2$s</string>
+    <string name="resumen_base">Base imponible</string>
+    <string name="resumen_iva">IVA (10 %)</string>
+    <string name="resumen_total">Total</string>
+    <string name="cerrar">Cerrar</string>
+    <string name="desc_imagen_producto">Imagen del producto</string>
+    <string name="desc_icono_estado">Estado del historial</string>
+
+    <!-- Errores de red (los usa ErroresRed para toda la app) -->
+    <string name="error_servidor_no_disponible">No se puede conectar con el servidor. Comprueba que Apache y MySQL están arrancados en XAMPP.</string>
+    <string name="error_sin_conexion">Sin conexión a internet. Revisa la red e inténtalo de nuevo.</string>
+    <string name="error_timeout">El servidor tarda demasiado en responder. Inténtalo de nuevo.</string>
+    <string name="error_respuesta_invalida">El servidor ha enviado una respuesta que no se puede leer.</string>
+    <string name="error_endpoint_no_encontrado">No se encuentra la API (error 404). Revisa la carpeta freshmarket_api en htdocs.</string>
+    <string name="error_servidor">Error interno del servidor (%1$d). Inténtalo más tarde.</string>
+    <string name="error_http">Error en la petición (código %1$d).</string>
+    <string name="error_permiso_red_local">Falta el permiso de red local para conectar con el servidor. Concédelo en Ajustes &gt; Aplicaciones &gt; FreshMarket &gt; Permisos.</string>
+    <string name="permiso_red_local_denegado">Sin el permiso de red local la app no puede conectar con el servidor XAMPP.</string>
+    <string name="error_inesperado">Ha ocurrido un error inesperado.</string>
+</resources>

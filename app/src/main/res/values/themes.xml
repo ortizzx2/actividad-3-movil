@@ -1,0 +1,37 @@
+<resources>
+    <!-- Tema base Material 3 con la paleta verde de FreshMarket -->
+    <style name="Base.Theme.FreshMarket" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/fm_primary</item>
+        <item name="colorOnPrimary">@color/fm_on_primary</item>
+        <item name="colorPrimaryContainer">@color/fm_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/fm_on_primary_container</item>
+        <item name="colorSecondary">@color/fm_secondary</item>
+        <item name="colorOnSecondary">@color/fm_on_secondary</item>
+        <!-- secondaryContainer = indicador activo del menú inferior -->
+        <item name="colorSecondaryContainer">@color/fm_primary_container</item>
+        <item name="colorOnSecondaryContainer">@color/fm_on_primary_container</item>
+        <item name="colorTertiary">@color/fm_secondary</item>
+        <item name="colorError">@color/fm_error</item>
+        <item name="android:colorBackground">@color/fm_background</item>
+        <item name="colorSurface">@color/fm_surface</item>
+        <item name="colorOnSurface">@color/fm_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/fm_on_surface_variant</item>
+        <item name="colorOutline">@color/fm_outline</item>
+        <item name="colorOutlineVariant">@color/fm_outline</item>
+        <item name="colorSurfaceVariant">@color/fm_surface_container_high</item>
+        <item name="colorSurfaceContainerLowest">@color/fm_surface</item>
+        <item name="colorSurfaceContainerLow">@color/fm_surface</item>
+        <item name="colorSurfaceContainer">@color/fm_surface_container</item>
+        <item name="colorSurfaceContainerHigh">@color/fm_surface_container_high</item>
+        <item name="colorSurfaceContainerHighest">@color/fm_surface_container_high</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="Theme.FreshMarket" parent="Base.Theme.FreshMarket" />
+
+    <!-- Títulos de pantalla de los fragments -->
+    <style name="TextAppearance.FreshMarket.TituloPantalla" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/fm_on_surface</item>
+    </style>
+</resources>

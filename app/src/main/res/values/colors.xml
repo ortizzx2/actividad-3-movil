@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="fm_primary">#2E7D32</color>
+    <color name="fm_on_primary">#FFFFFF</color>
+    <color name="fm_primary_container">#C8E6C9</color>
+    <color name="fm_on_primary_container">#0B3D0F</color>
+    <color name="fm_secondary">#EF6C00</color>
+    <color name="fm_on_secondary">#FFFFFF</color>
+    <color name="fm_background">#F6F8F5</color>
+    <color name="fm_surface">#FFFFFF</color>
+    <color name="fm_surface_container">#FFFFFF</color>
+    <color name="fm_surface_container_high">#EDF2EC</color>
+    <color name="fm_on_surface">#1B1F1B</color>
+    <color name="fm_on_surface_variant">#5F6660</color>
+    <color name="fm_outline">#DCE3DB</color>
+    <color name="fm_error">#C62828</color>
+</resources>
