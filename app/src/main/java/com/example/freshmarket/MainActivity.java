@@ -6,25 +6,31 @@ import android.view.View;
 import androidx.activity.EdgeToEdge;
 import androidx.activity.result.ActivityResultLauncher;
 import androidx.activity.result.contract.ActivityResultContracts;
+import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 import androidx.fragment.app.Fragment;
 
+import com.example.freshmarket.database.CarritoDao;
+import com.example.freshmarket.ui.fragments.CarritoFragment;
+import com.example.freshmarket.ui.fragments.CatalogoFragment;
+import com.example.freshmarket.ui.fragments.FavoritosFragment;
 import com.example.freshmarket.ui.fragments.PedidosFragment;
-import com.example.freshmarket.ui.fragments.SeccionPendienteFragment;
 import com.example.freshmarket.util.PermisoRedLocal;
+import com.google.android.material.badge.BadgeDrawable;
 import com.google.android.material.bottomnavigation.BottomNavigationView;
 import com.google.android.material.snackbar.Snackbar;
 
 /**
- * Activity principal: un FragmentContainerView y un BottomNavigationView.
- * Catálogo y Carrito usan un marcador temporal hasta integrar la rama de Isaac.
+ * Activity principal: un FragmentContainerView y un BottomNavigationView con
+ * Catálogo, Carrito (con badge de unidades), Pedidos y Favoritos.
  */
 public class MainActivity extends AppCompatActivity {
 
     private BottomNavigationView navegacion;
+    private CarritoDao carritoDao;
 
     /** Resultado del diálogo de permiso de red local (Android 17+). */
     private final ActivityResultLauncher<String> solicitudRedLocal =
@@ -60,6 +66,9 @@ public class MainActivity extends AppCompatActivity {
         });
         navegacion.setOnItemReselectedListener(item -> { /* no recargar */ });
 
+        carritoDao = new CarritoDao(this);
+        actualizarBadge();
+
         // El primer elemento ya viene seleccionado y no dispara el listener,
         // así que el fragment inicial se carga a mano (solo la primera vez).
         if (savedInstanceState == null) {
@@ -74,9 +83,31 @@ public class MainActivity extends AppCompatActivity {
         if (itemId == R.id.nav_pedidos) {
             return new PedidosFragment();
         } else if (itemId == R.id.nav_carrito) {
-            return SeccionPendienteFragment.newInstance(R.string.menu_carrito);
+            return new CarritoFragment();
+        } else if (itemId == R.id.nav_favoritos) {
+            return new FavoritosFragment();
         }
-        return SeccionPendienteFragment.newInstance(R.string.menu_catalogo);
+        return new CatalogoFragment();
+    }
+
+    /** Badge del icono del carrito con el total de unidades guardadas en SQLite. */
+    public void actualizarBadge() {
+        int unidades = carritoDao.totalUnidades();
+        BadgeDrawable badge = navegacion.getOrCreateBadge(R.id.nav_carrito);
+        badge.setNumber(unidades);
+        badge.setVisible(unidades > 0);
+    }
+
+    /** Snackbar anclado encima del menú inferior para que no lo tape. */
+    public void mostrarMensaje(@NonNull String mensaje) {
+        Snackbar.make(findViewById(R.id.fragmentContainer), mensaje, Snackbar.LENGTH_SHORT)
+                .setAnchorView(navegacion)
+                .show();
+    }
+
+    @NonNull
+    public BottomNavigationView getNavegacion() {
+        return navegacion;
     }
 
     private void mostrarFragment(Fragment fragment) {

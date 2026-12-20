@@ -6,9 +6,6 @@
     <string name="menu_carrito">Carrito</string>
     <string name="menu_pedidos">Pedidos</string>
 
-    <!-- Sección pendiente de integrar -->
-    <string name="seccion_pendiente_mensaje">Esta sección se desarrolla en la rama de Isaac y se añadirá al integrar las ramas.</string>
-
     <!-- Historial de pedidos -->
     <string name="pedidos_titulo">Mis pedidos</string>
     <string name="pedidos_subtitulo">Pedidos tramitados en FreshMarket</string>

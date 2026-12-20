@@ -1,0 +1,51 @@
+<resources>
+    <!-- Textos de Isaac: catálogo, carrito y favoritos -->
+    <string name="menu_favoritos">Favoritos</string>
+
+    <!-- Catálogo -->
+    <string name="catalogo_titulo">Catálogo</string>
+    <string name="catalogo_subtitulo">Productos frescos de FreshMarket</string>
+    <string name="catalogo_buscar">Buscar producto…</string>
+    <string name="catalogo_todas">Todas</string>
+    <string name="catalogo_stock">Stock: %1$d</string>
+    <string name="catalogo_cantidad">%1$d</string>
+    <string name="catalogo_anadir">Añadir</string>
+    <string name="catalogo_anadido">%1$d × %2$s añadido al carrito</string>
+    <string name="catalogo_stock_maximo">Stock máximo: ya tienes %1$d × %2$s en el carrito</string>
+    <string name="catalogo_error_titulo">No se pudo cargar el catálogo</string>
+    <string name="catalogo_error_mensaje">%1$s\n\nTu carrito sigue disponible sin conexión.</string>
+    <string name="catalogo_sin_resultados">Sin resultados</string>
+    <string name="catalogo_sin_resultados_mensaje">Prueba con otro nombre o categoría.</string>
+    <string name="desc_marcar_favorito">Marcar como favorito</string>
+    <string name="desc_quitar_favorito">Quitar de favoritos</string>
+    <string name="desc_menos">Quitar una unidad</string>
+    <string name="desc_mas">Añadir una unidad</string>
+    <string name="desc_eliminar">Eliminar del carrito</string>
+
+    <!-- Carrito -->
+    <string name="carrito_titulo">Mi carrito</string>
+    <string name="carrito_subtitulo">Se guarda en el móvil aunque no haya conexión</string>
+    <string name="carrito_precio_unidad">%1$s / ud.</string>
+    <string name="carrito_vacio_titulo">Tu carrito está vacío</string>
+    <string name="carrito_vacio_mensaje">Añade productos desde el catálogo.</string>
+    <string name="carrito_confirmar">Confirmar pedido</string>
+    <string name="carrito_enviando">Enviando…</string>
+    <string name="carrito_eliminado">%1$s eliminado del carrito</string>
+    <string name="carrito_deshacer">Deshacer</string>
+    <string name="carrito_dialogo_titulo">Confirmar pedido</string>
+    <string name="carrito_dialogo_total">Total a pagar: %1$s</string>
+    <string name="carrito_nombre">Nombre</string>
+    <string name="carrito_direccion">Dirección o notas de entrega</string>
+    <string name="carrito_campo_obligatorio">Campo obligatorio</string>
+    <string name="carrito_cancelar">Cancelar</string>
+    <string name="carrito_enviar">Enviar pedido</string>
+    <string name="carrito_pedido_ok_titulo">¡Pedido confirmado!</string>
+    <string name="carrito_pedido_ok_mensaje">Tu número de pedido es el #%1$d.\nTotal: %2$s</string>
+    <string name="carrito_aceptar">Aceptar</string>
+
+    <!-- Favoritos -->
+    <string name="favoritos_titulo">Mis favoritos</string>
+    <string name="favoritos_subtitulo">Guardados en el móvil para comprar rápido</string>
+    <string name="favoritos_vacio_titulo">Aún no tienes favoritos</string>
+    <string name="favoritos_vacio_mensaje">Pulsa el corazón de un producto en el catálogo.</string>
+</resources>

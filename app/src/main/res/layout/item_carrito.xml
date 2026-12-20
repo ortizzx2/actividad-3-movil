@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="?attr/materialCardViewElevatedStyle"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="6dp"
+    android:layout_marginBottom="6dp"
+    app:cardBackgroundColor="?attr/colorSurface"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="2dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp">
+
+        <ImageView
+            android:id="@+id/ivProductoCarrito"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:background="@drawable/bg_imagen_linea"
+            android:contentDescription="@string/desc_imagen_producto"
+            android:scaleType="centerCrop"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:src="@drawable/ic_image_placeholder" />
+
+        <TextView
+            android:id="@+id/tvNombreCarrito"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="4dp"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:textAppearance="?attr/textAppearanceTitleSmall"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@id/btnEliminarCarrito"
+            app:layout_constraintStart_toEndOf="@id/ivProductoCarrito"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="Leche Entera Asturiana 1L" />
+
+        <ImageButton
+            android:id="@+id/btnEliminarCarrito"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginTop="-8dp"
+            android:layout_marginEnd="-8dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/desc_eliminar"
+            android:src="@drawable/ic_delete"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:tint="?attr/colorOnSurfaceVariant" />
+
+        <TextView
+            android:id="@+id/tvPrecioCarrito"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="4dp"
+            android:textAppearance="?attr/textAppearanceBodySmall"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            app:layout_constraintStart_toEndOf="@id/ivProductoCarrito"
+            app:layout_constraintTop_toBottomOf="@id/tvNombreCarrito"
+            tools:text="1,15 € / ud." />
+
+        <ImageButton
+            android:id="@+id/btnMenosCarrito"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginStart="4dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/desc_menos"
+            android:src="@drawable/ic_remove"
+            app:layout_constraintStart_toEndOf="@id/ivProductoCarrito"
+            app:layout_constraintTop_toBottomOf="@id/tvPrecioCarrito"
+            app:tint="?attr/colorPrimary" />
+
+        <TextView
+            android:id="@+id/tvCantidadCarrito"
+            android:layout_width="32dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:textAppearance="?attr/textAppearanceTitleMedium"
+            app:layout_constraintBottom_toBottomOf="@id/btnMenosCarrito"
+            app:layout_constraintStart_toEndOf="@id/btnMenosCarrito"
+            app:layout_constraintTop_toTopOf="@id/btnMenosCarrito"
+            tools:text="2" />
+
+        <ImageButton
+            android:id="@+id/btnMasCarrito"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/desc_mas"
+            android:src="@drawable/ic_add"
+            app:layout_constraintStart_toEndOf="@id/tvCantidadCarrito"
+            app:layout_constraintTop_toTopOf="@id/btnMenosCarrito"
+            app:tint="?attr/colorPrimary" />
+
+        <TextView
+            android:id="@+id/tvSubtotalCarrito"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textAppearance="?attr/textAppearanceTitleMedium"
+            android:textColor="?attr/colorPrimary"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@id/btnMenosCarrito"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/btnMenosCarrito"
+            tools:text="2,30 €" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>
