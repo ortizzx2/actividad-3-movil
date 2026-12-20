@@ -17,3 +17,5 @@ local.properties
 # La memoria se entrega aparte (Word), no va al repositorio
 *.docx
 ~$*.docx
+# El informe de cada parte sí va en el repositorio
+!docs/Informe_*.docx
