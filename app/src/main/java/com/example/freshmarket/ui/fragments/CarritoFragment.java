@@ -1,7 +1,9 @@
 package com.example.freshmarket.ui.fragments;
 
 import android.os.Bundle;
+import android.text.Editable;
 import android.text.TextUtils;
+import android.text.TextWatcher;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -170,6 +172,8 @@ public class CarritoFragment extends Fragment implements CarritoAdapter.Listener
         TextInputLayout tilDireccion = vista.findViewById(R.id.tilDireccionCliente);
         TextInputEditText etNombre = vista.findViewById(R.id.etNombreCliente);
         TextInputEditText etDireccion = vista.findViewById(R.id.etDireccionCliente);
+        quitarErrorAlEscribir(etNombre, tilNombre);
+        quitarErrorAlEscribir(etDireccion, tilDireccion);
         ((TextView) vista.findViewById(R.id.tvTotalDialogo)).setText(
                 getString(R.string.carrito_dialogo_total, tvTotal.getText()));
 
@@ -192,6 +196,27 @@ public class CarritoFragment extends Fragment implements CarritoAdapter.Listener
                     }
                 }));
         dialogo.show();
+    }
+
+    /** El aviso "Campo obligatorio" desaparece en cuanto se escribe algo. */
+    private static void quitarErrorAlEscribir(@NonNull TextInputEditText campo,
+                                              @NonNull TextInputLayout contenedor) {
+        campo.addTextChangedListener(new TextWatcher() {
+            @Override
+            public void beforeTextChanged(CharSequence s, int start, int count, int after) {
+            }
+
+            @Override
+            public void onTextChanged(CharSequence s, int start, int before, int count) {
+            }
+
+            @Override
+            public void afterTextChanged(Editable s) {
+                if (contenedor.getError() != null && s.toString().trim().length() > 0) {
+                    contenedor.setError(null);
+                }
+            }
+        });
     }
 
     @NonNull
