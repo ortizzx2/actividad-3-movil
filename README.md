@@ -30,8 +30,8 @@ docs/                    Informes de cada parte
 
 | Rama | Persona | Contenido |
 |---|---|---|
-| `rama/edgar` | Edgar | Base de datos MySQL, API PHP con PDO, capa de red (Retrofit + Gson), historial de pedidos con su detalle en un BottomSheet, Manifest y Gradle |
-| `rama/isaac` | Isaac | CatalogoFragment, CarritoFragment, SQLite (FreshMarketDbHelper), navegación y favoritos |
+| `rama/edgar` | Edgar Ortiz | Base de datos MySQL, API PHP con PDO, capa de red (Retrofit + Gson), historial de pedidos con su detalle en un BottomSheet, Manifest y Gradle |
+| `rama/isaac` | Isaac Trujillo | CatalogoFragment, CarritoFragment, SQLite (FreshMarketDbHelper), navegación y favoritos |
 
 ## Instalación rápida
 

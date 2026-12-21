@@ -14,7 +14,7 @@
 .cxx
 local.properties
 
-# La memoria se entrega aparte (Word), no va al repositorio
+# Los Word de la memoria se quedan en local (en el repositorio solo va el PDF)
 *.docx
 ~$*.docx
 # El informe de cada parte sí va en el repositorio
